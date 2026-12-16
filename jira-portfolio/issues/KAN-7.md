@@ -1,7 +1,7 @@
 # KAN-7 – \[TEST\] Data Transmission and Reception at 20 cm
 
 - Type: Task
-- Status: To Do
+- Status: In Progress
 - Priority: High
 
 Parent: [KAN-4](KAN-4.md)

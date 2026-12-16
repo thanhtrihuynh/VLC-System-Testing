@@ -1,7 +1,7 @@
 # KAN-16 – TC-024 – Verify TFT Clear Function
 
 - Type: Subtask
-- Status: To Do
+- Status: Done
 - Priority: Medium
 
 Parent: [KAN-9](KAN-9.md)
@@ -93,4 +93,16 @@ Pending test execution.
 
 ## Reviewed attachments
 
+- [TC024\_01\_Web\_Before\_Clearing.jpg](../evidence/KAN-16/10044_TC024_01_Web_Before_Clearing.jpg)
+  ![Evidence](../evidence/KAN-16/10044_TC024_01_Web_Before_Clearing.jpg)
+- [TC024\_02\_Web\_After\_Clearing.jpg](../evidence/KAN-16/10043_TC024_02_Web_After_Clearing.jpg)
+  ![Evidence](../evidence/KAN-16/10043_TC024_02_Web_After_Clearing.jpg)
+- [TC024\_03\_New\_Session\_Confirmation.jpg](../evidence/KAN-16/10046_TC024_03_New_Session_Confirmation.jpg)
+  ![Evidence](../evidence/KAN-16/10046_TC024_03_New_Session_Confirmation.jpg)
+- [TC024\_04\_Reception\_History.jpg](../evidence/KAN-16/10042_TC024_04_Reception_History.jpg)
+  ![Evidence](../evidence/KAN-16/10042_TC024_04_Reception_History.jpg)
+- [TC024\_05\_TFT\_Before\_Clearing.jpg](../evidence/KAN-16/10045_TC024_05_TFT_Before_Clearing.jpg)
+  ![Evidence](../evidence/KAN-16/10045_TC024_05_TFT_Before_Clearing.jpg)
+- [TC024\_06\_TFT\_After\_Clearing.jpg](../evidence/KAN-16/10041_TC024_06_TFT_After_Clearing.jpg)
+  ![Evidence](../evidence/KAN-16/10041_TC024_06_TFT_After_Clearing.jpg)
 

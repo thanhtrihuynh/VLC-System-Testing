@@ -1,7 +1,7 @@
 # KAN-9 – \[TEST\] System Functional Testing
 
 - Type: Task
-- Status: In Progress
+- Status: Done
 - Priority: High
 
 Parent: [KAN-4](KAN-4.md)

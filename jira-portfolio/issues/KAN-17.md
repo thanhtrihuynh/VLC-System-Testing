@@ -1,7 +1,7 @@
 # KAN-17 – TC-025 – Verify Transmission Timer
 
 - Type: Subtask
-- Status: To Do
+- Status: Done
 - Priority: High
 
 Parent: [KAN-9](KAN-9.md)
@@ -100,4 +100,12 @@ Pending test execution.
 
 ## Reviewed attachments
 
+- [TC025\_01\_Timer\_Before\_Reset.jpg](../evidence/KAN-17/10050_TC025_01_Timer_Before_Reset.jpg)
+  ![Evidence](../evidence/KAN-17/10050_TC025_01_Timer_Before_Reset.jpg)
+- [TC025\_02\_New\_Session\_Timer\_Reset.jpg](../evidence/KAN-17/10047_TC025_02_New_Session_Timer_Reset.jpg)
+  ![Evidence](../evidence/KAN-17/10047_TC025_02_New_Session_Timer_Reset.jpg)
+- [TC025\_03\_Timer\_Restart\_After\_Reset.jpg](../evidence/KAN-17/10049_TC025_03_Timer_Restart_After_Reset.jpg)
+  ![Evidence](../evidence/KAN-17/10049_TC025_03_Timer_Restart_After_Reset.jpg)
+- [TC025\_04\_Reception\_History.jpg](../evidence/KAN-17/10048_TC025_04_Reception_History.jpg)
+  ![Evidence](../evidence/KAN-17/10048_TC025_04_Reception_History.jpg)
 
