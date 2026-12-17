@@ -14,7 +14,7 @@ Automatically exported from Jira. Only explicitly approved work items are listed
 | [KAN-11](issues/KAN-11.md) | \[TC-001\] Verify FPGA and ESP32-S3 Hardware Operation | Subtask | Done | [KAN-5](issues/KAN-5.md) |
 | [KAN-12](issues/KAN-12.md) | \[TC-002\] Configure LED and Photodiode Positioning | Subtask | Done | [KAN-5](issues/KAN-5.md) |
 | [KAN-13](issues/KAN-13.md) | \[TC-003\] Prepare Test Data and Environmental Conditions | Subtask | Done | [KAN-5](issues/KAN-5.md) |
-| [KAN-19](issues/KAN-19.md) | \[TC-004\] Transmission and Reception at 9,600 Baud | Subtask | In Progress | [KAN-6](issues/KAN-6.md) |
+| [KAN-19](issues/KAN-19.md) | \[TC-004\] Transmission and Reception at 9,600 Baud | Subtask | Done | [KAN-6](issues/KAN-6.md) |
 | [KAN-14](issues/KAN-14.md) | TC-022 – Verify Baud Rate Configuration | Subtask | Done | [KAN-9](issues/KAN-9.md) |
 | [KAN-15](issues/KAN-15.md) | TC-023 – Verify Edge Delay Monitoring | Subtask | Done | [KAN-9](issues/KAN-9.md) |
 | [KAN-16](issues/KAN-16.md) | TC-024 – Verify TFT Clear Function | Subtask | Done | [KAN-9](issues/KAN-9.md) |
