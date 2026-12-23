@@ -1,4 +1,4 @@
-# KAN-14 – TC-022 – Verify Baud Rate Configuration
+# KAN-14 – TC-019 – Verify Baud Rate Configuration
 
 - Type: Subtask
 - Status: Done

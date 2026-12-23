@@ -1,7 +1,7 @@
 # KAN-4 – VLC System Testing &amp; Evaluation
 
 - Type: Epic
-- Status: In Progress
+- Status: Done
 - Priority: High
 
 ## Description
