@@ -77,7 +77,6 @@ Transmission and reception testing is organized by baud rate. Each baud rate is 
 | TC-005 | 19,200 | 52.083 µs | 10 |
 | TC-006 | 38,400 | 26.042 µs | 10 |
 | TC-007 | 57,600 | 17.361 µs | 10 |
-| TC-008 | 115,200 | 8.681 µs | 10 |
 | Total |  |  | 50 |
 
 
@@ -87,8 +86,7 @@ Transmission and reception testing is organized by baud rate. Each baud rate is 
 - TC-005 – Transmission and Reception at 19,200 Baud.
 - TC-006 – Transmission and Reception at 38,400 Baud.
 - TC-007 – Transmission and Reception at 57,600 Baud.
-- TC-008 – Transmission and Reception at 115,200 Baud.
-- TC-009 – Performance Evaluation and Result Analysis at 10 cm.
+- TC-008 – Performance Evaluation and Result Analysis at 10 cm.
 
 
 ### Expected Result
