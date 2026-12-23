@@ -6,7 +6,7 @@ Automatically exported from Jira. Only explicitly approved work items are listed
 |---|---|---|---|---|
 | [KAN-4](issues/KAN-4.md) | VLC System Testing &amp; Evaluation | Epic | In Progress | — |
 | [KAN-5](issues/KAN-5.md) | \[SETUP\] Test Environment Preparation | Task | Done | [KAN-4](issues/KAN-4.md) |
-| [KAN-6](issues/KAN-6.md) | \[TEST\] Data Transmission and Reception at 10 cm | Task | In Progress | [KAN-4](issues/KAN-4.md) |
+| [KAN-6](issues/KAN-6.md) | \[TEST\] Data Transmission and Reception at 10 cm | Task | Done | [KAN-4](issues/KAN-4.md) |
 | [KAN-7](issues/KAN-7.md) | \[TEST\] Data Transmission and Reception at 20 cm | Task | In Progress | [KAN-4](issues/KAN-4.md) |
 | [KAN-8](issues/KAN-8.md) | \[TEST\] Data Transmission and Reception at 40 cm | Task | In Progress | [KAN-4](issues/KAN-4.md) |
 | [KAN-9](issues/KAN-9.md) | \[TEST\] System Functional Testing | Task | Done | [KAN-4](issues/KAN-4.md) |

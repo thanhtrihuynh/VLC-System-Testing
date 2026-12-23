@@ -1,7 +1,7 @@
 # KAN-6 – \[TEST\] Data Transmission and Reception at 10 cm
 
 - Type: Task
-- Status: In Progress
+- Status: Done
 - Priority: High
 
 Parent: [KAN-4](KAN-4.md)
@@ -77,7 +77,7 @@ Transmission and reception testing is organized by baud rate. Each baud rate is 
 | TC-005 | 19,200 | 52.083 µs | 10 |
 | TC-006 | 38,400 | 26.042 µs | 10 |
 | TC-007 | 57,600 | 17.361 µs | 10 |
-| Total |  |  | 50 |
+| Total |  |  | 40 |
 
 
 ### Related Test Cases
